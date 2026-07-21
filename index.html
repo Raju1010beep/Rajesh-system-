@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <!-- SEO -->
+    <title>RAJESH | AI Powered Futuristic Search System</title>
+    <meta name="description" content="RAJESH SYSTEM - Bhavishyatil AI Search Portal. Fast, secure ani neon style madhe jagbharachi mahiti shodha.">
+    <meta name="theme-color" content="#000000">
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;900&family=Inter:wght@400&display=swap" rel="stylesheet">
+
+    <style>
+        :root { --neon: #00f5ff; --bg: #000; }
+        *{box-sizing:border-box;margin:0;padding:0}
+        
+        body { 
+            background: var(--bg); color: #fff; 
+            font-family: 'Inter', sans-serif; 
+            min-height: 100vh; /* height:100vh chya problem sathi */
+            display: flex; align-items: center; justify-content: center; 
+            overflow-x: hidden; 
+            padding: 20px; /* Mobile la side space */
+        }
+
+        /* Grid Background */
+        body::before{
+            content:"";position:fixed;inset:0;
+            background:linear-gradient(transparent 95%, var(--neon) 96%) 0 0/ 50px 50px,
+                       linear-gradient(90deg, transparent 95%, var(--neon) 96%) 0 0/ 50px 50px;
+            opacity:0.07;animation:moveGrid 30s linear infinite;z-index:-1;
+        }
+        @keyframes moveGrid{to{transform:translate(50px,50px)}}
+
+        /* Loader */
+        #init-loader { 
+            position: fixed; inset: 0; background: #000; z-index: 200;
+            display: flex; align-items: center; justify-content: center;
+            animation: start-sequence 1.5s forwards 1.5s;
+        }
+        .logo-display { 
+            font-family:'Orbitron'; font-size: clamp(2.5rem, 12vw, 4rem); font-weight: 900; color: #fff;
+            text-shadow: 0 0 20px var(--neon), 0 0 40px var(--neon);
+            animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.5} }
+        @keyframes start-sequence { to { opacity: 0; visibility: hidden; } }
+        
+        /* Main UI */
+        .main-ui { 
+            text-align: center; width: 100%; max-width: 800px;
+            opacity: 0; animation: fadeIn 1s forwards 2s;
+        }
+        @keyframes fadeIn { to { opacity: 1; } }
+
+        h1 { 
+            font-family:'Orbitron'; 
+            font-size: clamp(2rem, 10vw, 3.5rem); /* Mobile la lahan hoil */
+            letter-spacing: 0.2rem; /* Mobile la kami */
+            color: var(--neon);
+            text-shadow: 0 0 10px var(--neon);
+            margin-bottom: 0.5rem; text-transform: uppercase;
+        }
+        .tagline{
+            color:#aaa;
+            margin-bottom:2rem;
+            font-size: clamp(0.9rem, 4vw, 1.1rem); /* Mobile responsive */
+            padding: 0 10px;
+        }
+
+        /* Search Form - Mobile la column hoil */
+        .search-form{
+            display:flex;
+            gap:10px;
+            flex-direction: row; /* PC la row */
+        }
+        .search-box {
+            flex:1; padding: 1rem 1.5rem; background: rgba(0,245,255,0.05); 
+            border: 1px solid rgba(0,245,255,0.3);
+            color: var(--neon); border-radius: 12px; font-size: 1rem; outline: none;
+            transition: .3s;
+            width: 100%;
+        }
+        .search-box:focus { border-color:var(--neon); box-shadow: 0 0 20px var(--neon); }
+        .search-btn{
+            padding:1rem 2rem;background:var(--neon);color:#000;border:none;
+            border-radius:12px;font-weight:900;cursor:pointer;transition:.3s;
+            font-family:'Orbitron';font-size:1rem;
+        }
+        .search-btn:hover{box-shadow:0 0 25px var(--neon)}
+        .search-btn:active{transform:scale(0.95)}
+        
+        /* Footer Fix */
+        footer{
+            position:absolute;
+            bottom:20px;
+            color:#00f5ff;
+            opacity:0.6;
+            font-size:.8rem;
+            text-align:center;
+            width:100%;
+            left:0;
+            padding: 0 20px;
+        }
+
+        /* MOBILE RESPONSIVE RULES */
+        @media (max-width: 600px) {
+            .search-form{
+                flex-direction: column; /* Mobile la button khali yeil */
+            }
+            .search-btn{
+                width:100%;
+            }
+            body{
+                padding: 15px;
+            }
+            h1{
+                letter-spacing: 0.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="init-loader"><div class="logo-display">RAJESH</div></div>
+
+    <main class="main-ui">
+        <h1>RAJESH</h1>
+        <p class="tagline">AI Powered Futuristic Search System</p>
+        
+        <form class="search-form" action="https://www.google.com/search" method="GET" target="_blank">
+            <input name="q" type="text" class="search-box" placeholder="SYSTEM ACTIVE... Kaay shodhaycha aahe?" autofocus autocomplete="off">
+            <button type="submit" class="search-btn">SEARCH</button>
+        </form>
+    </main>
+
+    <footer>
+        © 2026 RAJESH SYSTEM | Powered by Google 
+    </footer>
+
+</body>
+</html>
