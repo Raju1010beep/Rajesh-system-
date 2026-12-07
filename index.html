@@ -9,8 +9,8 @@
     <meta name="description" content="RAJESH SYSTEM - Bhavishyatil AI Search Portal. Fast, secure ani neon style madhe jagbharachi mahiti shodha.">
     <meta name="theme-color" content="#000000">
 
-    <!-- Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;900&family=Inter:wght@400&display=swap" rel="stylesheet">
+    <!-- Fonts (Orbitron, Inter ani Marathi sathi Rozha One) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&family=Orbitron:wght@400;900&family=Rozha+One&display=swap" rel="stylesheet">
 
     <style>
         :root { --neon: #00f5ff; --bg: #000; }
@@ -19,10 +19,10 @@
         body { 
             background: var(--bg); color: #fff; 
             font-family: 'Inter', sans-serif; 
-            min-height: 100vh; /* height:100vh chya problem sathi */
+            min-height: 100vh;
             display: flex; align-items: center; justify-content: center; 
             overflow-x: hidden; 
-            padding: 20px; /* Mobile la side space */
+            padding: 20px;
         }
 
         /* Grid Background */
@@ -40,12 +40,35 @@
             display: flex; align-items: center; justify-content: center;
             animation: start-sequence 1.5s forwards 1.5s;
         }
+
+        /* Loader madhil Golden Glowing Mahakali Style */
         .logo-display { 
-            font-family:'Orbitron'; font-size: clamp(2.5rem, 12vw, 4rem); font-weight: 900; color: #fff;
-            text-shadow: 0 0 20px var(--neon), 0 0 40px var(--neon);
-            animation: pulse 1.5s infinite;
+            font-family: 'Rozha One', serif;
+            font-size: clamp(3.5rem, 15vw, 6rem);
+            font-weight: bold;
+            letter-spacing: 3px;
+            
+            background: linear-gradient(
+                90deg, 
+                #8a5a00 0%, 
+                #d4af37 25%, 
+                #fff6b3 50%, 
+                #d4af37 75%, 
+                #8a5a00 100%
+            );
+            background-size: 200% auto;
+            color: transparent;
+            -webkit-background-clip: text;
+            background-clip: text;
+            filter: drop-shadow(0 0 15px rgba(212, 175, 55, 0.6));
+            animation: goldShine 2.5s linear infinite;
         }
-        @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.5} }
+
+        @keyframes goldShine {
+            0% { background-position: 200% center; }
+            100% { background-position: -200% center; }
+        }
+
         @keyframes start-sequence { to { opacity: 0; visibility: hidden; } }
         
         /* Main UI */
@@ -57,8 +80,8 @@
 
         h1 { 
             font-family:'Orbitron'; 
-            font-size: clamp(2rem, 10vw, 3.5rem); /* Mobile la lahan hoil */
-            letter-spacing: 0.2rem; /* Mobile la kami */
+            font-size: clamp(2rem, 10vw, 3.5rem);
+            letter-spacing: 0.2rem;
             color: var(--neon);
             text-shadow: 0 0 10px var(--neon);
             margin-bottom: 0.5rem; text-transform: uppercase;
@@ -66,15 +89,15 @@
         .tagline{
             color:#aaa;
             margin-bottom:2rem;
-            font-size: clamp(0.9rem, 4vw, 1.1rem); /* Mobile responsive */
+            font-size: clamp(0.9rem, 4vw, 1.1rem);
             padding: 0 10px;
         }
 
-        /* Search Form - Mobile la column hoil */
+        /* Search Form */
         .search-form{
             display:flex;
             gap:10px;
-            flex-direction: row; /* PC la row */
+            flex-direction: row;
         }
         .search-box {
             flex:1; padding: 1rem 1.5rem; background: rgba(0,245,255,0.05); 
@@ -108,7 +131,7 @@
         /* MOBILE RESPONSIVE RULES */
         @media (max-width: 600px) {
             .search-form{
-                flex-direction: column; /* Mobile la button khali yeil */
+                flex-direction: column;
             }
             .search-btn{
                 width:100%;
@@ -124,7 +147,7 @@
 </head>
 <body>
 
-    <div id="init-loader"><div class="logo-display">RAJESH</div></div>
+    <div id="init-loader"><div class="logo-display">महाकाली</div></div>
 
     <main class="main-ui">
         <h1>RAJESH</h1>
